@@ -16,7 +16,9 @@ AutoScout24 Car Listings Dataset (2025)
 - Streamlit
 
 ## Team Responsibilities
-- Elham Ahmedngus: Data Preprocessing
-- Abdinasir Mustafe: Exploratory Data Analysis
-- MD Hasibur Rahman: Data Visualization
 - Sara Rasoli: Dashboard Development and Evaluation
+- Elham Ahmedngus: Data Preprocessing
+- MD Hasibur Rahman: Data Visualization
+- Abdinasir Mustafe: Exploratory Data Analysis
+
+
