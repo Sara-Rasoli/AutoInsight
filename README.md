@@ -21,4 +21,16 @@ AutoScout24 Car Listings Dataset (2025)
 - MD Hasibur Rahman: Data Visualization
 - Abdinasir Mustafe: Exploratory Data Analysis
 
+- 
+## Dataset
+
+The cleaned dataset is stored in Google Drive because of its file size.
+
+- **Dataset:** cleaned_car_sales.csv
+- **Source:** Google Drive
+- **Access:** [Download Cleaned Dataset](https://drive.google.com/drive/folders/1G6eTgryKWB5X6FAmw5DsFldKUb0FvKoi?usp=sharing)
+
+
+
+
 
